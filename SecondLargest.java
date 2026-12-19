@@ -8,7 +8,7 @@ public class SecondLargest{
             if(arr[i] > largest){
                 secondLargest = largest;
                 largest = arr[i];
-            }else if(arr[i] > secondLargest && largest < arr){
+            }else if(arr[i] > secondLargest && largest < arr[i]){
                 secondLargest = arr[i];
             }
         }
